@@ -1,5 +1,13 @@
 # 변경 이력
 
+## [Unreleased] - 문서 · 하네스 점검 (2026-12-16)
+
+### Changed
+- 문서 곳곳의 낡은 "M3 처리자 미정" 을 ADR-17(집 Mac · USB, 도구 미정)로 고쳤다 — AGENTS · README · INDEX · 1_DESIGN · tasks · STATUS.
+- INDEX "지금 어디까지 왔나" 를 2026-11-22 기능까지 현행화, ADR 수 14 → 17, ADR-16 기각 대안 칸 보충, 1_DESIGN 변경 이력 날짜 순서 정리.
+- CLAUDE.md · AGENTS.md 에 "클라우드 APK 안 만듦 — 오너가 Mac 에서 `git pull` 후 `build-install-android.command`" 규칙.
+- STATUS 에 오너 결정 · PR(#1~#11) 기록표. 하네스 `comfunny-standard-docs` v2.5.5 에 ADR-15 · 16 · 17 과 저장소 이관 등재. 코드 변경 없음.
+
 ## [Unreleased] - 내 목소리 자료 모으기 (2026-11-22)
 
 ### Added

@@ -13,7 +13,8 @@
 
 - 오너는 **휴대폰으로 지시**하고, 결과는 **휴대폰에서 보고** 확인한다. **코드는 읽지 않는다.**
 - 그래서 기획 · 화면 작업의 끝은 **휴대폰에서 열리는 링크**다 — 화면 프로토타입은 [prototype/](prototype/README.md) 의 HTML 을 갱신해 링크로 보인다.
-  실제 앱 동작(카메라 · 녹음 · 소리)은 APK 를 폰에 깔아 확인한다(`build-install-android.command`).
+  실제 앱 동작(카메라 · 녹음 · 소리)은 APK 를 폰에 깔아 확인한다 — 오너가 Mac 폴더에서 `git pull`(main) 후 `build-install-android.command` 를 더블클릭한다.
+  **클라우드에서 APK 를 만들어 보내지 않는다**(Android SDK 없음 · 다른 서명 = 앱 삭제 = 가족 자료 삭제).
 - 보고는 **짧은 한국어**로: 무엇이 바뀌었는지 · 어디를 눌러 보면 되는지 · 오너가 정할 것. 코드 · 파일명 나열 금지.
 - 오너가 읽는 문서는 핵심만 보이게 쓴다. 이유 · 근거 · 세부는 `<details><summary>…</summary>` 로 접는다.
 - 질문은 **결정이 필요한 것만**, 선택지와 추천을 붙여서 묻는다. 오너가 최종 결정권자다.
@@ -29,6 +30,7 @@
 | **에러 · 로그** | `print()` 금지, `AppLogger`, 에러코드 `E-MCR-*`, 로그에 가족 파일 경로 · 내용 금지 | `[A-08]` |
 | **문서 동기화** | 코드를 바꾸면 `.project-docs/` 4종 · `STATUS.md` · `CHANGELOG.md` 를 같이 고친다 | `[A-09]` `[A-19]` |
 | **AI 는 M3** | M1 · M2 에 AI 를 넣지 않는다. M3 는 GATE 통과 + 처리자 재설계 후 | `[A-22 §6]` |
+| **하네스 등재** | 이 앱의 데이터 경로 결정(ADR-15 책 페이지 사진 예외 · ADR-16 폰 안 OCR · ADR-17 집 Mac 목소리)과 저장소 이관은 하네스 v2.5.5 `A-06-7` · 규칙 00 · 20 에 적었다. 새 예외 · 경로를 정하면 하네스에도 같이 적는다 | `[A-06-7]` |
 | **배포 금지** | 에이전트는 배포 명령을 실행하지 않는다. 스토어 배포 안 함(가족 앱) | `[A-04]` |
 
 ## 2. 작업 절차 [A-19 요약]
@@ -54,7 +56,7 @@
 | :--- | :--- |
 | 지금 상태 · 할 일 | [.project-docs/STATUS.md](.project-docs/STATUS.md) |
 | 문서 지도 · 마일스톤 | [.project-docs/INDEX.md](.project-docs/INDEX.md) |
-| 설계 SSOT (ADR 14건) | [.project-docs/1_DESIGN.md](.project-docs/1_DESIGN.md) |
+| 설계 SSOT (ADR 17건) | [.project-docs/1_DESIGN.md](.project-docs/1_DESIGN.md) |
 | 화면 설계 · 실행 단계 | [specs/astra-reading/](.project-docs/specs/astra-reading/tasks.md) |
 | 화면 프로토타입 (휴대폰용 HTML) | [prototype/](prototype/README.md) |
 | 변경 기록 | [CHANGELOG.md](CHANGELOG.md) |
